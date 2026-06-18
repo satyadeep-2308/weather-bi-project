@@ -6,6 +6,7 @@ apache-airflow-providers-common-sql==2.0.1
 apache-airflow-providers-smtp==3.0.1
 apache-airflow-providers-standard==1.14.0
 apache-airflow-task-sdk==1.2.2
+ipykernel @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_908a9n7o3f/croot/ipykernel_1737660707910/work
 jupyter @ file:///Users/builder/cbouss/buildout/croot/jupyter_1742577908394/work
 jupyter-console @ file:///Users/builder/cbouss/buildout/croot/jupyter_console_1739485173236/work
 jupyter-events @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_93fqb7dsil/croot/jupyter_events_1741184594429/work
@@ -21,8 +22,10 @@ jupyterlab_widgets @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000
 lckr_jupyterlab_variableinspector @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_9arj0c61z0/croot/jupyterlab-variableinspector_1744638302188/work
 matplotlib==3.10.0
 matplotlib-inline @ file:///Users/builder/cbouss/buildout/croot/matplotlib-inline_1732916182598/work
+nbconvert @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_e4p9a3fnm6/croot/nbconvert-meta_1741184656667/work
 numpy @ file:///opt/miniconda3/conda-bld/numpy_and_numpy_base_1761579343762/work/dist/numpy-2.2.5-cp313-cp313-macosx_12_0_arm64.whl#sha256=3e05beeed52b63423c831cbb4931e0ddead1997ca7646b5ebd577c2c681bd4a9
 numpydoc @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_aazhuhybib/croot/numpydoc_1750958634459/work
+openpyxl @ file:///Users/builder/cbouss/buildout/croot/openpyxl_1739486465110/work
 pandas @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_5d428janjn/croot/pandas_1752846501836/work/dist/pandas-2.3.1-cp313-cp313-macosx_11_0_arm64.whl#sha256=27492143a4b026f0eb92fc89841272bb8c376bb46b4986baffa6d2620565b12e
 psycopg2-binary==2.9.12
 pyarrow @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_a8rnfim4h1/croot/pyarrow_1738232810450/work/python
@@ -30,3 +33,4 @@ python-dotenv @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/
 requests @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_6fxef5l5oe/croot/requests_1750426350797/work
 requests-file @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_bfbabejyv2/croot/requests-file_1749719739174/work
 requests-toolbelt @ file:///Users/builder/cbouss/perseverance-python-buildout/croot/requests-toolbelt_1731721330284/work
+SQLAlchemy==2.0.51
