@@ -60,7 +60,7 @@ pip install -r requirements.txt
 ### 3. Configure environment
 ```bash
 cp .env.example .env
-# Edit .env — add your OpenWeatherMap API key and PostgreSQL URL
+Edit .env — add your OpenWeatherMap API key and PostgreSQL URL
 ```
 
 ### 4. Set up PostgreSQL
@@ -117,5 +117,4 @@ Paris, London, Berlin, Rome, Munich
 - Pipeline runs daily at 02:00 AM and takes ~20 seconds end-to-end
 
 ## Author
-MADSC301 — Business Intelligence
-EU Business School Munich — Term 3 AY 2025/26
+Satyadeep Panga
