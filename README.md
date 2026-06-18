@@ -48,7 +48,7 @@ weather-bi-project/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/weather-bi-project.git
+git clone https://github.com/satyadeep-2308/weather-bi-project.git
 cd weather-bi-project
 ```
 
@@ -60,7 +60,7 @@ pip install -r requirements.txt
 ### 3. Configure environment
 ```bash
 cp .env.example .env
-Edit .env — add your OpenWeatherMap API key and PostgreSQL URL
+#Edit .env — add your OpenWeatherMap API key and PostgreSQL URL
 ```
 
 ### 4. Set up PostgreSQL
